@@ -1,0 +1,7 @@
+
+.env
+college_env/
+__pycache__/
+*.pyc
+chat_data.json
+*.pkl
